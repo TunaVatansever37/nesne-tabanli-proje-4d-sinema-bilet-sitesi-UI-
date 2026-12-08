@@ -1,0 +1,17 @@
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\bin\Debug\net10.0-windows\4DsinemaUI.exe
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\bin\Debug\net10.0-windows\4DsinemaUI.deps.json
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\bin\Debug\net10.0-windows\4DsinemaUI.runtimeconfig.json
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\bin\Debug\net10.0-windows\4DsinemaUI.dll
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\bin\Debug\net10.0-windows\4DsinemaUI.pdb
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\_4DsinemaUI.Form1.resources
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.AssemblyInfo.cs
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.dll
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\refint\4DsinemaUI.dll
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.pdb
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.genruntimeconfig.cache
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\ref\4DsinemaUI.dll
+C:\Users\hp\source\repos\4DsinemaUI\4DsinemaUI\obj\Debug\net10.0-windows\4DsinemaUI.csproj.Up2Date
